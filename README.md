@@ -16,7 +16,7 @@ The audio files are **not** stored here.
 
 ## Data
 
-The recordings are available from Zenodo under controlled access: https://doi.org/10.5281/zenodo.22260230
+The recordings are available from Zenodo under controlled access: https://doi.org/10.5281/zenodo.25431330
 
 The dataset contains 7,440 WAV files (7.9 h) from 155 participants: 75 healthy controls (HC), 33 patients with Alzheimer's disease (AD) and 47 patients with Parkinson's disease (PD). Each participant has 48 files.
 
